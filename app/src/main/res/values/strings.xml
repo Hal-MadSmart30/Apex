@@ -1,0 +1,199 @@
+<resources>
+    <string name="app_name">Apex</string>
+
+    <!-- Navigation -->
+    <string name="nav_cockpit">Cockpit</string>
+    <string name="nav_trips">Trips</string>
+    <string name="nav_tuning">Sensors</string>
+
+    <!-- GPS Status -->
+    <string name="gps_status_no_permission">No GPS Access</string>
+    <string name="gps_status_disabled">GPS Disabled</string>
+    <string name="gps_status_searching">Acquiring Fix</string>
+    <string name="gps_status_locked">GPS Lock</string>
+    <string name="gps_status_signal_lost">Signal Lost</string>
+    <string name="gps_offline_badge">100% OFFLINE</string>
+    <string name="gps_accuracy_format">±%.0fm</string>
+    <string name="gps_satellites_format">%1$d/%2$d SAT</string>
+
+    <!-- Speed & Units -->
+    <string name="unit_kmh">km/h</string>
+    <string name="unit_mph">mph</string>
+    <string name="unit_km">km</string>
+    <string name="unit_mi">mi</string>
+    <string name="unit_meters">m</string>
+    <string name="unit_feet">ft</string>
+    <string name="unit_mps2">m/s²</string>
+    <string name="unit_g">G</string>
+    <string name="speed_alert_badge">OVER LIMIT</string>
+
+    <!-- Telemetry Labels -->
+    <string name="metric_max_speed">MAX SPEED</string>
+    <string name="metric_avg_speed">AVG SPEED</string>
+    <string name="metric_distance">DISTANCE</string>
+    <string name="metric_duration">DURATION</string>
+    <string name="metric_altitude">ALTITUDE</string>
+    <string name="metric_heading">HEADING</string>
+    <string name="metric_accel">LONG. ACCEL</string>
+    <string name="metric_accuracy">ACCURACY</string>
+    <string name="metric_coordinates">COORDINATES</string>
+    <string name="metric_peak_g">PEAK G</string>
+    <string name="metric_no_fix">--</string>
+
+    <!-- Controls -->
+    <string name="action_start">Start Trip</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_save_trip">Save</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_close">Close</string>
+    <string name="action_grant_permission">Grant GPS Access</string>
+    <string name="action_open_settings">App Settings</string>
+    <string name="action_enable_gps">Enable GPS</string>
+    <string name="action_clear_all">Clear All</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_hud_mirror">Toggle HUD windshield mirror mode</string>
+    <string name="cd_theme_toggle">Toggle night cockpit or daylight theme</string>
+    <string name="cd_speedometer_gauge">Live speedometer dial</string>
+    <string name="cd_analogue_gauge">Analogue dial speedometer</string>
+    <string name="cd_digital_gauge">Digital segmented speedometer</string>
+    <string name="cd_hybrid_gauge">Hybrid automotive cluster speedometer</string>
+    <string name="cd_delete_trip">Delete saved trip</string>
+    <string name="cd_gps_signal">GPS signal indicator</string>
+    <string name="cd_speed_chart">Raw versus filtered speed comparison chart</string>
+
+    <!-- Gauge Modes -->
+    <string name="gauge_mode_analogue">Analogue</string>
+    <string name="gauge_mode_hybrid">Hybrid</string>
+    <string name="gauge_mode_digital">Digital</string>
+
+    <!-- Transport Modes -->
+    <string name="transport_walk">Walk</string>
+    <string name="transport_bicycle">Cycle</string>
+    <string name="transport_motorbike">Bike</string>
+    <string name="transport_car">Car</string>
+    <string name="transport_train">Train</string>
+    <string name="transport_flight">Flight</string>
+
+    <!-- Offline En-Route Tracker -->
+    <string name="route_tracker_walk_badge">OFFLINE TRAIL TRACKER</string>
+    <string name="route_tracker_bicycle_badge">OFFLINE CYCLE TRACKER</string>
+    <string name="route_tracker_motorbike_badge">OFFLINE BIKE TRACKER</string>
+    <string name="route_tracker_car_badge">OFFLINE RADAR TRACKING</string>
+    <string name="route_tracker_train_badge">OFFLINE RAIL TRACKER</string>
+    <string name="route_tracker_flight_badge">OFFLINE FLIGHT TRACKER</string>
+    <string name="route_tracker_title_format">%1$s Route Tracker</string>
+    <string name="route_mode_chip_format">%1$s Mode</string>
+    <string name="route_trip_chip_format">TRIP: %1$s %2$s</string>
+    <string name="route_standby_idle">Start a trip to record your live route</string>
+    <string name="route_standby_tracking">Move outdoors to trace your GPS path</string>
+    <string name="route_standby_no_gps">Waiting for offline GPS lock</string>
+    <string name="route_signal_label">SIGNAL: OFFLINE GNSS</string>
+    <string name="route_points_format">TRACK PTS: %1$d</string>
+    <string name="route_heading_format">HEADING: %1$s</string>
+    <string name="route_collapse_action">Collapse to Speedometer</string>
+    <string name="cd_expand_route_tracker">Expand full-screen route tracker</string>
+    <string name="cd_back_to_cockpit">Back to speedometer</string>
+    <string name="cd_route_icon_format">Live %1$s position on route</string>
+
+    <!-- Permission & GPS States -->
+    <string name="permission_title">Precision GPS Required</string>
+    <string name="permission_rationale">Apex reads raw satellite signals directly from your device GPS receiver for accurate offline speed without mobile data or Google Play Services.</string>
+    <string name="permission_denied_permanent">Location permission is permanently denied. Open App Settings and allow Precise Location to measure speed.</string>
+    <string name="gps_disabled_title">GPS Receiver Is Off</string>
+    <string name="gps_disabled_desc">Turn on device Location (GPS) so Apex can lock onto satellites offline.</string>
+    <string name="gps_searching_hint">Move outdoors with a clear sky view for a faster satellite lock. Inertial sensors remain active.</string>
+
+    <!-- Trips Screen -->
+    <string name="trips_title">Trip History</string>
+    <string name="trips_subtitle">Saved offline in local Room database</string>
+    <string name="trips_summary_count">TRIPS</string>
+    <string name="trips_summary_distance">TOTAL DIST</string>
+    <string name="trips_summary_top_speed">ALL-TIME MAX</string>
+    <string name="trips_empty_title">No Saved Trips Yet</string>
+    <string name="trips_empty_desc">Start a drive in Cockpit and tap Save when finished. Every trip is recorded 100% offline.</string>
+    <string name="trips_delete_confirm_title">Delete Trip?</string>
+    <string name="trips_delete_confirm_body">This removes the selected trip permanently from local storage.</string>
+    <string name="trips_clear_confirm_title">Clear All Trips?</string>
+    <string name="trips_clear_confirm_body">All saved offline trips will be permanently deleted.</string>
+    <string name="trips_saved_snackbar">Trip saved locally</string>
+    <string name="trips_nothing_to_save_snackbar">Drive a short distance before saving</string>
+    <string name="trips_reset_snackbar">Trip telemetry reset</string>
+
+    <!-- Sensors & Settings Screen -->
+    <string name="tuning_title">Sensors &amp; Tuning</string>
+    <string name="tuning_subtitle">Offline GNSS + IMU sensor fusion</string>
+    <string name="section_display">Display &amp; Units</string>
+    <string name="section_filter">Speed Filter Engine</string>
+    <string name="section_diagnostics">Live Sensor Diagnostics</string>
+    <string name="section_safety">Alerts &amp; Power</string>
+
+    <string name="filter_kalman">Kalman</string>
+    <string name="filter_ema">EMA</string>
+    <string name="filter_raw">Raw GPS</string>
+    <string name="filter_kalman_full">Kalman + IMU</string>
+    <string name="filter_ema_full">Adaptive EMA</string>
+    <string name="filter_raw_full">Unfiltered GPS</string>
+
+    <string name="setting_speed_unit">Speed Unit</string>
+    <string name="setting_dual_unit">Dual Unit Readout</string>
+    <string name="setting_dual_unit_desc">Show secondary km/h or mph beneath main dial</string>
+    <string name="setting_dark_mode">Night Cockpit Theme</string>
+    <string name="setting_dark_mode_desc">OLED obsidian contrast for night driving</string>
+    <string name="setting_hud_mode">HUD Mirror Mode</string>
+    <string name="setting_hud_mode_desc">Flip display horizontally for windshield reflection</string>
+    <string name="setting_keep_screen_on">Keep Screen Awake</string>
+    <string name="setting_keep_screen_on_desc">Prevent dimming while speedometer is active</string>
+    <string name="setting_speed_alert">Speed Alert Threshold</string>
+    <string name="setting_speed_alert_off">Off</string>
+    <string name="setting_haptic_alert">Haptic Overspeed Pulse</string>
+    <string name="setting_haptic_alert_desc">Gentle vibration when crossing threshold</string>
+    <string name="setting_audio_alert">Audio Overspeed Beep</string>
+    <string name="setting_audio_alert_desc">Subtle ToneGenerator chime when exceeding limit</string>
+    <string name="hud_active_badge">HUD</string>
+    <string name="limit_chip_off">LIMIT OFF</string>
+    <string name="limit_sheet_title">Speed Limit Alert</string>
+    <string name="limit_sheet_desc">Flash gauge red and play a subtle beep when exceeded.</string>
+    <string name="screen_awake_label">AWAKE</string>
+
+    <!-- Cluster Themes & Billing -->
+    <string name="cd_open_themes">Open cluster themes selector</string>
+    <string name="themes_sheet_title">Cluster Themes</string>
+    <string name="themes_sheet_subtitle">Live dial styling · Offline ready</string>
+    <string name="theme_badge_active">Active</string>
+    <string name="theme_badge_free">Free</string>
+    <string name="theme_badge_pro">Pro</string>
+    <string name="theme_unlock_all">Unlock All Themes</string>
+    <string name="theme_unlock_all_price">Unlock All Themes — %1$s</string>
+    <string name="theme_restore_purchase">Restore Purchase</string>
+    <string name="theme_unlocked_label">All 6 Themes Unlocked</string>
+    <string name="setting_cluster_theme">Cluster Theme</string>
+    <string name="setting_cluster_theme_desc">Choose dial colors, needle glow, and typography</string>
+
+    <string name="tuning_process_noise">Process Noise (Q)</string>
+    <string name="tuning_process_noise_desc">Higher reacts faster to sudden acceleration</string>
+    <string name="tuning_measurement_noise">Measurement Noise (R)</string>
+    <string name="tuning_measurement_noise_desc">Higher smooths out GPS speed jitter</string>
+    <string name="tuning_ema_alpha">EMA Smoothing (α)</string>
+    <string name="tuning_ema_alpha_desc">Higher responds faster; lower damps jitter</string>
+    <string name="tuning_restore_defaults">Restore Filter Defaults</string>
+
+    <string name="diag_chart_title">Raw GPS vs Filtered Speed</string>
+    <string name="diag_legend_filtered">Filtered</string>
+    <string name="diag_legend_raw">Raw GPS</string>
+    <string name="diag_raw_speed">RAW GPS</string>
+    <string name="diag_filtered_speed">FILTERED</string>
+    <string name="diag_jitter_delta">CORRECTION</string>
+    <string name="diag_variance">KALMAN P</string>
+    <string name="diag_imu_source">IMU SOURCE</string>
+    <string name="diag_accel_vec">LINEAR |A|</string>
+    <string name="diag_gps_fixes">GPS FIXES</string>
+    <string name="diag_zupt_active">STANDSTILL LOCK</string>
+    <string name="diag_zupt_inactive">MOVING / OPEN</string>
+    <string name="diag_sensor_linear">Linear Accel</string>
+    <string name="diag_sensor_accel_hpf">Accel (HPF)</string>
+    <string name="diag_sensor_unavailable">None</string>
+</resources>

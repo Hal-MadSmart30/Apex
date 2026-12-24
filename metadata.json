@@ -1,0 +1,6 @@
+{
+  "name": "Apex",
+  "description": "Offline-first GPS car speedometer with Kalman filter sensor fusion, dual km/h and mph readout, HUD mirror mode, and local trip telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
